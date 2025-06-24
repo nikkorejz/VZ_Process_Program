@@ -1,6 +1,6 @@
 rem @Echo off
-cell_vz	
+ cell_vz_g	
  ovpem_vnz	
- vzi_val2509
+ vzi_val1601n
 vzi_par4
 rem @cls
